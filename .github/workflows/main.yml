@@ -11,6 +11,11 @@ jobs:
       - name: Start ZYnORA Agent
         run: echo "ZYnORA Agent started successfully"
 
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
       - name: Check video editor
         run: ffmpeg -version
 
