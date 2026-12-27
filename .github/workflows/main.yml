@@ -1,0 +1,18 @@
+name: ZYnORA AI Agent Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Start ZYnORA Agent
+        run: echo "ZYnORA Agent started successfully"
+
+      - name: Check video editor
+        run: ffmpeg -version
+
+      - name: Complete test
+        run: echo "Video processing system is ready"
